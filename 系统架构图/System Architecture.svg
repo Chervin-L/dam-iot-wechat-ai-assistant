@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="940" viewBox="0 0 1800 940"><rect width="1800" height="940" fill="white"/>
+<rect x="60.0" y="10.0" width="1680" height="62" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="900" y="50.2" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" fill="#162f44">IoT-Based Dam Environmental Monitoring and Temperature Control System with an AI Voice Assistant</text>
+<polyline points="660,72 660,88 553,88 553,104" fill="none" stroke="#2377a3" stroke-width="2.6" stroke-dasharray="10 8"/>
+<polyline points="1140,72 1140,88 1440,88 1440,104" fill="none" stroke="#0b736d" stroke-width="2.6" stroke-dasharray="10 8"/>
+<rect x="38.0" y="104.0" width="1030" height="56" fill="#edf6fc" stroke="#2377a3" stroke-width="2.2"/>
+<rect x="1117.0" y="104.0" width="646" height="56" fill="#ecf8f5" stroke="#0b736d" stroke-width="2.2"/>
+<text x="553" y="140.86" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#2377a3">Environmental Monitoring and Concrete Temperature Control</text>
+<text x="1440" y="140.86" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" fill="#0b736d">Chervin AI Voice Assistant</text>
+<polyline points="195,160 195,184" fill="none" stroke="#2377a3" stroke-width="2.6" stroke-dasharray="10 8"/>
+<polyline points="553,160 553,184" fill="none" stroke="#2377a3" stroke-width="2.6" stroke-dasharray="10 8"/>
+<polyline points="911,160 911,184" fill="none" stroke="#2377a3" stroke-width="2.6" stroke-dasharray="10 8"/>
+<polyline points="1270,160 1270,184" fill="none" stroke="#0b736d" stroke-width="2.6" stroke-dasharray="10 8"/>
+<polyline points="1610,160 1610,184" fill="none" stroke="#0b736d" stroke-width="2.6" stroke-dasharray="10 8"/>
+<g>
+<rect x="38.0" y="184.0" width="314" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="195" y="217.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#162f44">Air temperature &amp; RH</text>
+<text x="195" y="251.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">DHT11</text>
+</g>
+<g>
+<rect x="378.0" y="184.0" width="350" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="553" y="217.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#162f44">Smoke and light</text>
+<text x="553" y="251.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">MQ-2 · Photoresistor</text>
+</g>
+<g>
+<rect x="754.0" y="184.0" width="314" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="911" y="217.16" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#162f44">Temperature &amp; flow</text>
+<text x="911" y="251.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">6 × DS18B20 · YF-S201C</text>
+</g>
+<polyline points="195,268 195,294 553,294" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polyline points="911,268 911,294 553,294" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polyline points="553,268 553,320" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="553,320 546.0,304.0 560.0,304.0" fill="#162f44"/>
+<g>
+<rect x="303.0" y="320.0" width="500" height="84" fill="#edf6fc" stroke="#2377a3" stroke-width="2.2"/>
+<text x="553" y="353.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#2377a3">Data acquisition and control</text>
+<text x="553" y="387.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">STM32F103C8T6</text>
+</g>
+<polyline points="365,404 365,430 195,430 195,470" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="195,470 188.0,454.0 202.0,454.0" fill="#162f44"/>
+<text x="250" y="459.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">I²C</text>
+<polyline points="741,404 741,430 911,430 911,470" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="911,470 904.0,454.0 918.0,454.0" fill="#162f44"/>
+<text x="966" y="459.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">PWM</text>
+<polyline points="553,404 553,470" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="553,470 546.0,454.0 560.0,454.0" fill="#162f44"/>
+<polygon points="553,404 560.0,420.0 546.0,420.0" fill="#162f44"/>
+<text x="622" y="444.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">UART</text>
+<g>
+<rect x="38.0" y="470.0" width="314" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="195" y="503.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#162f44">Local display</text>
+<text x="195" y="537.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">OLED screen</text>
+</g>
+<g>
+<rect x="378.0" y="470.0" width="350" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="553" y="503.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#162f44">Wi-Fi interface</text>
+<text x="553" y="537.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">ESP8266-01S</text>
+</g>
+<g>
+<rect x="754.0" y="470.0" width="314" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="911" y="503.16" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#162f44">Cooling water valve</text>
+<text x="911" y="537.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">SG90 servo actuator</text>
+</g>
+<polyline points="553,554 553,622" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="553,622 546.0,606.0 560.0,606.0" fill="#162f44"/>
+<polygon points="553,554 560.0,570.0 546.0,570.0" fill="#162f44"/>
+<text x="686" y="594.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">Wi-Fi · MQTT / JSON</text>
+<g>
+<rect x="303.0" y="622.0" width="500" height="84" fill="#edf6fc" stroke="#2377a3" stroke-width="2.2"/>
+<text x="553" y="655.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#2377a3">OneNET IoT platform</text>
+<text x="553" y="689.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">Data storage and device management</text>
+</g>
+<polyline points="415,706 415,728 288,728 288,751" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="288,751 281.0,735.0 295.0,735.0" fill="#162f44"/>
+<polygon points="415,706 422.0,722.0 408.0,722.0" fill="#162f44"/>
+<polyline points="691,706 691,728 818,728 818,751" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="818,751 811.0,735.0 825.0,735.0" fill="#162f44"/>
+<text x="200" y="735.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">HTTPS API</text>
+<g transform="translate(288 788) scale(0.78)" fill="none" stroke="#2377a3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="-22" y="-37" width="44" height="74" rx="6"/><path d="M-7 -28H7 M-4 28H4"/>
+</g>
+<g transform="translate(818 788) scale(0.78)" fill="none" stroke="#2377a3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="-46" y="-32" width="92" height="58" rx="3"/><path d="M0 26V38 M-23 38H23 M-33 11L-15 -5L0 5L29 -18"/>
+</g>
+<text x="288" y="853.5" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" fill="#2377a3">Mobile · WeChat Mini Program</text>
+<text x="818" y="853.5" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" fill="#2377a3">Desktop · OneNET dashboard</text>
+<g>
+<rect x="1117.0" y="184.0" width="306" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="1270" y="217.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#162f44">Voice input</text>
+<text x="1270" y="251.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">INMP441 microphone</text>
+</g>
+<g>
+<rect x="1457.0" y="184.0" width="306" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="1610" y="217.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#162f44">Voice output</text>
+<text x="1610" y="251.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">Amplifier and speaker</text>
+</g>
+<polyline points="1270,268 1270,320" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="1270,320 1263.0,304.0 1277.0,304.0" fill="#162f44"/>
+<polyline points="1610,320 1610,268" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="1610,268 1617.0,284.0 1603.0,284.0" fill="#162f44"/>
+<g>
+<rect x="1173.0" y="320.0" width="534" height="84" fill="#ecf8f5" stroke="#0b736d" stroke-width="2.2"/>
+<text x="1440" y="353.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#0b736d">On-site voice terminal</text>
+<text x="1440" y="387.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">ESP32-S3</text>
+</g>
+<polyline points="1440,404 1440,470" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="1440,470 1433.0,454.0 1447.0,454.0" fill="#162f44"/>
+<polygon points="1440,404 1447.0,420.0 1433.0,420.0" fill="#162f44"/>
+<text x="1270" y="444.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">WebSocket</text>
+<text x="1604" y="444.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">or MQTT + UDP</text>
+<g>
+<rect x="1173.0" y="470.0" width="534" height="84" fill="#ecf8f5" stroke="#0b736d" stroke-width="2.2"/>
+<text x="1440" y="503.84" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#0b736d">Chervin voice service</text>
+<text x="1440" y="537.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">Xiaozhi AI · PC</text>
+</g>
+<polyline points="1440,554 1440,588" fill="none" stroke="#0b736d" stroke-width="2.6" stroke-dasharray="10 8"/>
+<text x="1600" y="579.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">Local Q&amp;A</text>
+<g>
+<rect x="1117.0" y="622.0" width="306" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="1270" y="655.16" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#162f44">Knowledge base</text>
+<text x="1270" y="689.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">RAGFlow retrieval</text>
+</g>
+<g>
+<rect x="1457.0" y="622.0" width="306" height="84" fill="white" stroke="#162f44" stroke-width="2.2"/>
+<text x="1610" y="654.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#162f44">Local language model</text>
+<text x="1610" y="689.48" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#405b6e">Ollama · DeepSeek-R1</text>
+</g>
+<polyline points="1440,588 1270,588 1270,622" fill="none" stroke="#0b736d" stroke-width="2.6" stroke-dasharray="10 8"/>
+<polyline points="1440,588 1610,588 1610,622" fill="none" stroke="#0b736d" stroke-width="2.6" stroke-dasharray="10 8"/>
+<g transform="translate(1440 788) scale(0.78)" fill="none" stroke="#0b736d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="-14" y="-36" width="28" height="46" rx="14"/><path d="M-27 -5V0A27 27 0 0 0 27 0V-5 M0 27V38 M-15 38H15 M-42 -12V7 M42 -12V7 M-55 -5V1 M55 -5V1"/>
+</g>
+<text x="1440" y="853.5" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700" fill="#0b736d">Field staff · Engineering Q&amp;A</text>
+<polyline points="1270,706 1270,728 1610,728 1610,706" fill="none" stroke="#0b736d" stroke-width="2.6" stroke-dasharray="10 8"/>
+<polyline points="1440,728 1440,751" fill="none" stroke="#0b736d" stroke-width="2.6" stroke-dasharray="10 8"/>
+<polyline points="1100,170 1100,864" fill="none" stroke="#d7e2e8" stroke-width="2.6" />
+<polyline points="38,879 1763,879" fill="none" stroke="#d7e2e8" stroke-width="2.6" />
+<polyline points="234,908 307,908" fill="none" stroke="#2377a3" stroke-width="2.6" stroke-dasharray="10 8"/>
+<text x="455" y="915.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">Functional grouping</text>
+<polyline points="747,908 820,908" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="820,908 804.0,915.0 804.0,901.0" fill="#162f44"/>
+<text x="975" y="915.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">Data or control signal</text>
+<polyline points="1295,908 1368,908" fill="none" stroke="#162f44" stroke-width="2.6" />
+<polygon points="1368,908 1352.0,915.0 1352.0,901.0" fill="#162f44"/>
+<polygon points="1295,908 1311.0,901.0 1311.0,915.0" fill="#162f44"/>
+<text x="1500" y="915.14" text-anchor="middle" font-family="Microsoft YaHei,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#405b6e">Two-way link</text>
+</svg>

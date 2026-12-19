@@ -1,0 +1,147 @@
+<!-- index.wxml -->
+<view class="page-container">
+<!-- 头部天气 -->
+<view class="header-container">
+  <view class="header-1">
+    <view>空气质量</view>
+    <view>气温</view>
+    <view>{{district}}-{{city}}</view> <!-- 动态位置 -->
+  </view>
+  <view class="header-2">
+    <view>{{aqi}}良</view> <!-- 空气质量 -->
+    <view>{{temp}}℃</view> <!-- 温度 -->
+    <view>{{weather}}</view> <!-- 天气 -->
+  </view>
+  <view class="header-3">
+    <view>运动-较不宜  风向-{{wind}}  紫外线-最弱  钓鱼-适宜</view> <!-- 风向动态 -->
+  </view>
+</view>
+
+  <!-- 中间数据 -->
+  <view class="data-container">
+    <!-- 数据项：设备状态 -->
+    <view class="data-item device-status">
+      <image src="/图片/设备状态.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">设备状态</view>
+        <view class="data-value" wx:if="{{device_status.data.list[0].status == 1}}">在线</view>
+        <view class="data-value" wx:elif="{{device_status.data.list[0].status != 1}}" style="color: red;">离线</view>
+      </view>
+    </view>
+
+    <!-- 数据项：球阀状态 -->
+    <view class="data-item curtain-switch">
+      <image src="/图片/传感器.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">球阀状态</view>
+        <view class="data-value">
+          <switch checked="{{switch2_checked}}" bindchange="onenet_set_device_property" data-param="gateswitch" color="#3d77ff"/>
+        </view>
+      </view>
+    </view>
+
+    <!-- 数据项：环境湿度 -->
+    <view class="data-item environment-temperature">
+      <image src="/图片/湿度.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">环境湿度</view>
+        <view class="data-value">{{onenet_data.data[2].value}}%</view>
+      </view>
+    </view>
+
+    <!-- 数据项：环境温度 -->
+    <view class="data-item environment-temperature">
+      <image src="/图片/温度.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">环境温度</view>
+        <view class="data-value">{{onenet_data.data[11].value}}℃</view>
+      </view>
+    </view>
+
+    <!-- 数据项：环境光照度 -->
+    <view class="data-item environment-light">
+      <image src="/图片/光敏.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">环境光照度</view>
+        <view class="data-value">{{onenet_data.data[3].value}}lx</view>
+      </view>
+    </view>
+   
+
+    <!-- 数据项：环境烟雾值 -->
+    <view class="data-item environment-ppm">
+      <image src="/图片/ppm.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">环境烟雾值</view>
+        <view class="data-value">{{onenet_data.data[4].value}}ppm</view>
+      </view>
+    </view>
+
+    <!-- 数据项：混凝土温度1 -->
+    <view class="data-item environment-temperature">
+      <image src="/图片/温度.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">环境温度</view>
+        <view class="data-value">{{onenet_data.data[5].value}}℃</view>
+      </view>
+    </view>
+
+    <!-- 数据项：混凝土温度2 -->
+    <view class="data-item environment-temperature">
+      <image src="/图片/温度.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">混凝土温度2</view>
+        <view class="data-value">{{onenet_data.data[6].value}}℃</view>
+      </view>
+    </view>
+
+    <!-- 数据项：混凝土温度3 -->
+    <view class="data-item environment-temperature">
+      <image src="/图片/温度.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">混凝土温度3</view>
+        <view class="data-value">{{onenet_data.data[7].value}}℃</view>
+      </view>
+    </view>
+
+    <!-- 数据项：混凝土温度4 -->
+    <view class="data-item environment-temperature">
+      <image src="/图片/温度.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">混凝土温度4</view>
+        <view class="data-value">{{onenet_data.data[8].value}}℃</view>
+      </view>
+    </view>
+
+    <!-- 数据项：冷凝水温度1 -->
+    <view class="data-item environment-temperature">
+      <image src="/图片/温度.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">冷凝水温度1</view>
+        <view class="data-value">{{onenet_data.data[9].value}}℃</view>
+      </view>
+    </view>
+  
+    <!-- 数据项：冷凝水温度2 -->
+    <view class="data-item environment-temperature">
+      <image src="/图片/温度.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">冷凝水温度2</view>
+        <view class="data-value">{{onenet_data.data[10].value}}℃</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 灯光亮度控制 -->
+  <view class="light-control-container">
+    <view class="data-item light-brightness">
+      <image src="/图片/传感器.png" class="data-picture"/>
+      <view class="data-text">
+        <view class="data-title">阀门开启程度</view>
+        <view class="data-value">
+          <slider min="-90" max="90" step="1" value="{{switch3_checked}}" bindchange="onenet_set_device_property" data-param="gateswitch2" show-value/>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

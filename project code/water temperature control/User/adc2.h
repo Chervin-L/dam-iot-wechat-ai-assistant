@@ -1,0 +1,17 @@
+#ifndef __ADC2_H
+#define __ADC2_H	
+#include "sys.h"
+
+////////////////////////////////////////////////////////////////////////////////// 
+//ALIENTEK战舰STM32开发板
+//ADC 代码	   
+//正点原子@ALIENTEK
+////////////////////////////////////////////////////////////////////////////////// 
+
+void LSENS_Init(void);
+u16  Get_Adc2(u8 ch); 
+u16 Get_Adc_Average2(u8 ch,u8 times); 
+
+float LSENS_GetLight(void);
+
+#endif 

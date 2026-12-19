@@ -1,0 +1,12 @@
+~$*
+旧版备份/
+*.uvguix.*
+*.bak
+**/Objects/
+**/Listings/
+**/DebugConfig/
+
+# Original demonstration files exceed GitHub's 100 MB limit.
+# The introduction page uses the split copies in media/.
+/*.mp4
+media/demo.mp4
