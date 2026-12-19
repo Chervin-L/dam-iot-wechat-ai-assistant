@@ -1,4 +1,5 @@
 # IoT-Based Dam Environmental Monitoring and Temperature Control System with an AI Voice Assistant
+[简体中文](./README_ch.md)
 
 Project page: [https://chervin-l.github.io/iot-dam-environmental-monitoring/](https://chervin-l.github.io/iot-dam-environmental-monitoring/)
 
@@ -15,7 +16,7 @@ As mass concrete cures, its core and surface can cool at different rates. Operat
 
 ## Project introduction video
 
-The demonstration is split into six module videos. Play them on the project page.
+The demonstration is split into six module videos. Play them on the [project page](https://chervin-l.github.io/iot-dam-environmental-monitoring/).
 
 | Module | Content |
 | --- | --- |

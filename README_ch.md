@@ -14,18 +14,16 @@
 
 ## 项目介绍视频
 
-六个模块均保留原片的 4K 画面、原声和中英字幕。第 3 段的温控演示从 00:16.9 开始。
+六个模块均保留原片的 4K 画面、原声和中英字幕。第 3 段的温控演示从 00:16.9 开始。请在[项目页](https://chervin-l.github.io/iot-dam-environmental-monitoring/)播放。
 
 | 模块 | 时长 | 大小 |
 | --- | ---: | ---: |
-| [01  环境传感器、六路测温与 OLED 显示](./media/01-sensors-and-oled.mp4) | 27.0 秒 | 81.60 MiB |
-| [02  水流量采集、ESP8266 联网与 OneNET 实时上报](./media/02-flow-and-onenet.mp4) | 55.0 秒 | 95.48 MiB |
-| [03  微信小程序与温控阀门演示](./media/03-wechat-and-temperature-control.mp4) | 22.3 秒 | 32.58 MiB |
-| [04  ESP32-S3 语音终端与上电启动](./media/04-voice-terminal.mp4) | 25.0 秒 | 74.78 MiB |
-| [05  唤醒 Chervin、温控防裂提问与回答上篇](./media/05-chervin-question-and-answer.mp4) | 29.0 秒 | 86.21 MiB |
-| [06  温控防裂回答续篇与演示总结](./media/06-chervin-answer-and-summary.mp4) | 19.7 秒 | 47.84 MiB |
-
-也可在[项目页](https://chervin-l.github.io/iot-dam-environmental-monitoring/)直接播放这些分段。
+| 01  环境传感器、六路测温与 OLED 显示 | 27.0 秒 | 81.60 MiB |
+| 02  水流量采集、ESP8266 联网与 OneNET 实时上报 | 55.0 秒 | 95.48 MiB |
+| 03  微信小程序与温控阀门演示 | 22.3 秒 | 32.58 MiB |
+| 04  ESP32-S3 语音终端与上电启动 | 25.0 秒 | 74.78 MiB |
+| 05  唤醒 Chervin、温控防裂提问与回答上篇 | 29.0 秒 | 86.21 MiB |
+| 06  温控防裂回答续篇与演示总结 | 19.7 秒 | 47.84 MiB |
 
 ## 工程结果
 
