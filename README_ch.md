@@ -1,7 +1,7 @@
-# 大坝环境监测与温控物联网系统及 AI 语音助手
-[English](./README.md) · [项目页](https://chervin-l.github.io/iot-dam-environmental-monitoring/)
+# 大坝温控物联网：微信小程序与 AI 语音助手
+[English](./README.md) · [项目页](https://chervin-l.github.io/dam-iot-wechat-ai-assistant/)
 
-大体积混凝土浇筑后，内部与表面的降温速度可能不同。现场人员既要观察各测点的温差，也要知道冷却水是否在流动。本项目用两套 STM32 工程分别演示**六路测温与远程监测**、**三路温度判断与阀门动作**，并用 ESP32-S3 语音终端提供水利工程问答。
+大体积混凝土浇筑后，内部与表面的降温速度可能不同。现场人员可以在**微信小程序**中对比各测点的温度，在 OneNET 平台查看冷却水流量。两块 STM32 板分别负责六路测温和基于三路温度的阀门控制。**ESP32-S3 AI 语音助手**可回答水利工程问题。
 
 ## 工程实物与系统架构
 
@@ -14,7 +14,7 @@
 
 ## 项目介绍视频
 
-六个模块均保留原片的 4K 画面、原声和中英字幕。第 3 段的温控演示从 00:16.9 开始。请在[项目页](https://chervin-l.github.io/iot-dam-environmental-monitoring/)播放。
+六个模块均保留原片的 4K 画面、原声和中英字幕。第 3 段的温控演示从 00:16.9 开始。请在[项目页](https://chervin-l.github.io/dam-iot-wechat-ai-assistant/)播放。
 
 | 模块 | 时长 | 大小 |
 | --- | ---: | ---: |

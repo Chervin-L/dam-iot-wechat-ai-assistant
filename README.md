@@ -1,9 +1,9 @@
-# IoT-Based Dam Environmental Monitoring and Temperature Control System with an AI Voice Assistant
+# Dam IoT: Temperature Control, WeChat Mini Program and AI Voice Assistant
 [简体中文](./README_ch.md)
 
-Project page: [https://chervin-l.github.io/iot-dam-environmental-monitoring/](https://chervin-l.github.io/iot-dam-environmental-monitoring/)
+Project page: [https://chervin-l.github.io/dam-iot-wechat-ai-assistant/](https://chervin-l.github.io/dam-iot-wechat-ai-assistant/)
 
-As mass concrete cures, its core and surface can cool at different rates. Operators need to compare temperatures across locations and check whether cooling water is flowing. This prototype uses separate STM32 projects for **six-channel monitoring** and **three-probe valve control**. An ESP32-S3 voice terminal answers water engineering questions.
+As mass concrete cures, its core and surface can cool at different rates. Operators can compare temperatures in a **WeChat Mini Program** and check cooling-water flow on the OneNET dashboard. Separate STM32 boards handle six-channel temperature sensing and three-probe valve control. An **ESP32-S3 AI voice assistant** answers water engineering questions.
 
 ## Hardware and architecture
 
@@ -16,7 +16,7 @@ As mass concrete cures, its core and surface can cool at different rates. Operat
 
 ## Project introduction video
 
-The demonstration is split into six module videos. Play them on the [project page](https://chervin-l.github.io/iot-dam-environmental-monitoring/).
+The demonstration is split into six module videos. Play them on the [project page](https://chervin-l.github.io/dam-iot-wechat-ai-assistant/).
 
 | Module | Content |
 | --- | --- |
