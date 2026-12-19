@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IoT-Based Dam Environmental Monitoring and Temperature Control System with an AI Voice Assistant</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; color: #eaf0f5; background: #101820; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 980px; margin: auto; padding: clamp(1.2rem, 4vw, 2.4rem); }
+    h1 { font-size: clamp(1.45rem, 3.4vw, 2.1rem); margin: 0 0 .7rem; }
+    h2 { font-size: 1.15rem; margin: 0 0 .55rem; }
+    p { margin: .45rem 0; }
+    .muted { color: #abbccb; }
+    .panel { background: #182632; border: 1px solid #344753; border-radius: .7rem; padding: 1rem 1.1rem; margin: 1rem 0; }
+    img, video { display: block; width: 100%; margin-top: .7rem; border-radius: .45rem; background: #0b1218; }
+    a { color: #91d7f3; }
+  </style>
+</head>
+<body>
+<main>
+  <section class="panel">
+    <h1>IoT-Based Dam Environmental Monitoring and Temperature Control System with an AI Voice Assistant</h1>
+    <p class="muted">As mass concrete cures, its core and surface can cool at different rates. Operators need to compare temperatures across locations and check whether cooling water is flowing. This prototype uses separate STM32 projects for six-channel monitoring and three-probe valve control. An ESP32-S3 voice terminal answers water engineering questions.</p>
+    <p><a href="https://github.com/Chervin-L/iot-dam-environmental-monitoring">GitHub repository</a></p>
+  </section>
+
+  <section class="panel">
+    <h2>System architecture</h2>
+    <img src="系统架构图/System Architecture.png" alt="Dam monitoring, temperature control and the separate voice assistant">
+  </section>
+
+  <section class="panel">
+    <h2>Project introduction video</h2>
+    <p class="muted">The original demonstration is split into six parts without re-encoding, because GitHub cannot store the full 418 MB file.</p>
+    <p class="muted">Part 1</p>
+    <video controls preload="metadata" src="media/demo-part-00.mp4"></video>
+    <p class="muted">Part 2</p>
+    <video controls preload="metadata" src="media/demo-part-01.mp4"></video>
+    <p class="muted">Part 3</p>
+    <video controls preload="metadata" src="media/demo-part-02.mp4"></video>
+    <p class="muted">Part 4</p>
+    <video controls preload="metadata" src="media/demo-part-03.mp4"></video>
+    <p class="muted">Part 5</p>
+    <video controls preload="metadata" src="media/demo-part-04.mp4"></video>
+    <p class="muted">Part 6</p>
+    <video controls preload="metadata" src="media/demo-part-05.mp4"></video>
+  </section>
+</main>
+</body>
+</html>

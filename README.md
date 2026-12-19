@@ -23,6 +23,8 @@ The original demonstration is larger than GitHub's 100 MB file limit, so it is s
 5. [Part 5](./media/demo-part-04.mp4)
 6. [Part 6](./media/demo-part-05.mp4)
 
+Play the same parts on the [project page](https://chervin-l.github.io/iot-dam-environmental-monitoring/).
+
 ## Engineering results
 
 ### 1. Six temperature channels and OneNET telemetry

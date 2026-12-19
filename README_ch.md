@@ -23,6 +23,8 @@
 5. [第 5 段](./media/demo-part-04.mp4)
 6. [第 6 段](./media/demo-part-05.mp4)
 
+也可在[项目页](https://chervin-l.github.io/iot-dam-environmental-monitoring/)直接播放这些分段。
+
 ## 工程结果
 
 ### 1. 六路测温与 OneNET 数据上报
