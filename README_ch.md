@@ -1,5 +1,5 @@
 # 大坝环境监测与温控物联网系统及 AI 语音助手
-[English](./README.md) · [中文设计报告](./作品介绍文档_物联网信息采集与ai助手.docx) · [可编辑架构图](./系统架构图/系统架构图.svg)
+[English](./README.md) · [项目页](https://chervin-l.github.io/iot-dam-environmental-monitoring/)
 
 大体积混凝土浇筑后，内部与表面的降温速度可能不同。现场人员既要观察各测点的温差，也要知道冷却水是否在流动。本项目用两套 STM32 工程分别演示**六路测温与远程监测**、**三路温度判断与阀门动作**，并用 ESP32-S3 语音终端提供水利工程问答。
 
@@ -10,18 +10,20 @@
 | ![语音终端、舵机、传感器采集板和流量计](./pic/硬件总览.jpg) | ![采集板及多路测温探头引线](./pic/信息采集_硬件.jpg) |
 | 上方为语音终端和扬声器，左上为演示阀门动作的舵机，左下为流量计。 | 主控读取传感器，在 OLED 上显示数据，并通过 ESP8266-01S 联网。 |
 
-![大坝环境监测与温控物联网系统及 AI 语音助手总体架构](./系统架构图/系统架构图.png)
+![大坝环境监测与温控物联网系统及 AI 语音助手总体架构](./pic/系统架构图.png)
 
 ## 项目介绍视频
 
-原始演示视频超过 GitHub 的 100 MB 单文件限制，因此在不重新编码、不降低画质的前提下分成 6 段。
+六个模块均保留原片的 4K 画面、原声和中英字幕。第 3 段的温控演示从 00:16.9 开始。
 
-1. [第 1 段](./media/demo-part-00.mp4)
-2. [第 2 段](./media/demo-part-01.mp4)
-3. [第 3 段](./media/demo-part-02.mp4)
-4. [第 4 段](./media/demo-part-03.mp4)
-5. [第 5 段](./media/demo-part-04.mp4)
-6. [第 6 段](./media/demo-part-05.mp4)
+| 模块 | 时长 | 大小 |
+| --- | ---: | ---: |
+| [01  环境传感器、六路测温与 OLED 显示](./media/01-sensors-and-oled.mp4) | 27.0 秒 | 81.60 MiB |
+| [02  水流量采集、ESP8266 联网与 OneNET 实时上报](./media/02-flow-and-onenet.mp4) | 55.0 秒 | 95.48 MiB |
+| [03  微信小程序与温控阀门演示](./media/03-wechat-and-temperature-control.mp4) | 22.3 秒 | 32.58 MiB |
+| [04  ESP32-S3 语音终端与上电启动](./media/04-voice-terminal.mp4) | 25.0 秒 | 74.78 MiB |
+| [05  唤醒 Chervin、温控防裂提问与回答上篇](./media/05-chervin-question-and-answer.mp4) | 29.0 秒 | 86.21 MiB |
+| [06  温控防裂回答续篇与演示总结](./media/06-chervin-answer-and-summary.mp4) | 19.7 秒 | 47.84 MiB |
 
 也可在[项目页](https://chervin-l.github.io/iot-dam-environmental-monitoring/)直接播放这些分段。
 
@@ -59,7 +61,7 @@ STM32F103C8T6 读取六路 DS18B20 温度、DHT11 环境温湿度、MQ-2 烟雾�
 
 ## 软件仿真与语音试验
 
-以下小节沿用[设计报告](./作品介绍文档_物联网信息采集与ai助手.docx)的章节和图号。
+以下小节沿用设计报告的章节和图号。
 
 ### 3.3 Proteus 仿真
 
